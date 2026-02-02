@@ -1,0 +1,7 @@
+name: langgraph-demo
+dependencies: 
+  - langgraph
+  - langchain
+  - langchain-openai
+  - python-dotenv
+  - ipykernel
